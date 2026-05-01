@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# env
+.env
+
+# system
+.DS_Store
+Thumbs.db
+
+# models
+vosk_model/
+
+# logs
+*.log
+
+# local scripts
+*.bat

@@ -1,0 +1,23 @@
+{
+  "gestures": {
+    "toggle_scroll": "blink",
+    "previous_page": "mouth"
+  },
+  "thresholds": {
+    "ear_blink": 0.18,
+    "mouth_open": 0.12
+  },
+  "timings": {
+    "blink_hold": 0.8,
+    "mouth_hold": 1.0,
+    "cooldown": 1.5,
+    "scroll_interval": 1.0
+  },
+  "smoothing": {
+    "alpha": 0.2
+  },
+  "accessibility": {
+    "voice_enabled": true,
+    "auto_pause_on_face_loss": true
+  }
+}
